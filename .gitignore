@@ -1,15 +1,25 @@
 
+<<<<<<< HEAD
 # Python cache
 __pycache__/
 *.py[cod]
 *$py.class
+=======
+# Python
+__pycache__/
+*.pyc
+>>>>>>> origin/main
 
 # Virtual environments
 venv/
 .venv/
 env/
 
+<<<<<<< HEAD
 # Jupyter Notebook
+=======
+# Jupyter
+>>>>>>> origin/main
 .ipynb_checkpoints/
 
 # Model files
@@ -19,6 +29,7 @@ env/
 *.joblib
 *.pt
 *.pth
+<<<<<<< HEAD
 *.onnx
 
 # Dataset files
@@ -39,5 +50,19 @@ env/
 *.log
 
 # OS generated files
+=======
+
+# Environment variables
+.env
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# OS files
+>>>>>>> origin/main
 .DS_Store
 Thumbs.db
