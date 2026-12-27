@@ -1,0 +1,4 @@
+,Accuracy,Precision,Recall,F1-score,Training time
+Baseline 1a: Logistic Regression,0.789,0.736,0.75,0.729,0 s
+Baseline 1b: Random Forest,0.906,0.886,0.869,0.874,1 s
+Baseline 2: Simple CNN (3 conv),0.82,0.807,0.845,0.808,1.9 min

@@ -1,0 +1,11 @@
+Perturbation,Level,Test_F1
+Gaussian noise (sigma),0.0,0.8386329913968983
+Gaussian noise (sigma),10.0,0.6915427776865479
+Gaussian noise (sigma),20.0,0.5252574954519624
+Gaussian noise (sigma),30.0,0.34793835474869955
+Gaussian noise (sigma),40.0,0.23456518971224855
+Brightness x,0.5,0.49107726375753946
+Brightness x,0.75,0.7006997495968084
+Brightness x,1.0,0.8386329913968983
+Brightness x,1.25,0.7223247290254939
+Brightness x,1.5,0.5947572035807329

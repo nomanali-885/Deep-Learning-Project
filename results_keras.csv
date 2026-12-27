@@ -1,0 +1,7 @@
+,Params,Params,Train_s,Train_s,Infer_ms,Infer_ms,Accuracy,Accuracy,F1,F1,Rotten_recall,Rotten_recall,Gap,Gap
+,mean,std,mean,std,mean,std,mean,std,mean,std,mean,std,mean,std
+Model,,,,,,,,,,,,,,
+A: ANN,3179912.0,0.0,45.567,6.783,7.447,0.335,0.628,0.016,0.599,0.017,0.639,0.079,-0.052,0.039
+B: Small CNN,1143880.0,0.0,137.1,14.382,266.737,13.735,0.836,0.031,0.803,0.049,0.91,0.043,0.016,0.014
+C1: MobileNetV2 (frozen),2268232.0,0.0,146.733,36.065,813.823,27.297,0.747,0.009,0.639,0.02,0.917,0.0,0.135,0.025
+C2: MobileNetV2 (fine-tuned),2268232.0,0.0,260.4,55.303,858.73,85.061,0.76,0.023,0.657,0.017,0.931,0.012,0.135,0.025

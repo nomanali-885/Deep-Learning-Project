@@ -1,0 +1,16 @@
+Run,Arch,Size,LR,Batch,Optimizer,Dropout,Label_smooth,Aug,Fine_tune_layers,Params,Val_F1,Train_s,Best
+1,mnv2,96,0.00121,32,adam,0.4,0.0,light,30,2268232,0.845,128.5,False
+2,cnn,96,0.00027,32,adamw,0.4,0.1,light,0,223208,0.059,111.3,False
+3,mnv2,160,0.00011,32,adam,0.37,0.1,strong,30,2268232,0.842,543.6,False
+4,cnn,64,0.00168,32,adam,0.14,0.0,light,0,28712,0.111,34.9,False
+5,cnn,96,0.00031,16,adamw,0.54,0.0,strong,0,28712,0.587,240.8,False
+6,mnv2,160,0.00029,32,adamw,0.21,0.1,strong,60,2268232,0.847,733.2,False
+7,mnv2,128,0.00029,32,adamw,0.1,0.0,light,30,2268232,0.815,320.2,False
+8,cnn,96,0.00054,16,adam,0.13,0.1,light,0,407304,0.852,298.2,True
+9,mnv2,128,0.00086,16,adam,0.12,0.1,strong,60,2268232,0.821,289.5,False
+10,cnn,64,0.00232,16,adam,0.36,0.0,strong,0,407304,0.7,174.2,False
+11,cnn,128,0.00194,16,adam,0.18,0.1,light,0,407304,0.819,538.3,False
+12,cnn,96,0.00057,16,adam,0.18,0.1,light,0,407304,0.829,356.3,False
+13,mnv2,160,0.0002,32,adamw,0.26,0.1,strong,60,2268232,0.813,548.3,False
+14,cnn,128,0.00064,16,adam,0.17,0.0,light,0,900968,0.109,176.0,False
+15,cnn,96,0.0002,16,adam,0.11,0.1,light,0,102920,0.749,203.1,False

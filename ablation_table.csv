@@ -1,0 +1,9 @@
+Config,F1_mean,F1_std,Acc_mean,Val_F1,Params,Delta_F1_vs_full
+Full proposed model,0.817,0.023,0.846,0.802,407304,0.0
+- augmentation,0.052,0.035,0.154,0.043,407304,-0.765
+- dropout,0.539,0.446,0.594,0.561,407304,-0.278
+- label smoothing,0.821,0.021,0.846,0.775,407304,0.004
+- class weights,0.832,0.026,0.865,0.811,407304,0.015
+- LR scheduler,0.772,0.047,0.818,0.758,407304,-0.045
+Bare model (all of the above removed),0.506,0.411,0.562,0.547,407304,-0.311
+Other family: mnv2 (best trial 6),0.846,0.01,0.896,0.839,2268232,0.029

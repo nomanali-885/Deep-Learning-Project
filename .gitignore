@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+logs/
+.ipynb_checkpoints/
+.env
+# dataset is not stored in the repo (see README for the download link)
+Comprehensive*/
